@@ -7,19 +7,19 @@
 ## 📸 Screenshots - لقطات الشاشة
 
 ### 🏠 Main Overview
-![Main Page](./Assets/mainpage.jpg)
+![Main Page](./Assets/mainpage.png)
 
 ### 🔑 Authentication / Login
-![Login Page](./Assets/loginpage.jpg)
+![Login Page](./Assets/loginpage.png)
 
 ### 👨‍🎓 Student Dashboard
-![Student Page](./Assets/studentpage.jpg)
+![Student Page](./Assets/studentpage.png)
 
 ### 🧑‍🏫 Mentor Dashboard
-![Mentor Page](./Assets/mentorpage.jpg)
+![Mentor Page](./Assets/mentorpage.png)
 
 ### ⚙️ Super-Admin Dashboard
-![Admin Page](./Assets/adminpage.jpg)
+![Admin Page](./Assets/adminpage.png)
 
 ---
 
